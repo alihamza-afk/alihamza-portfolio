@@ -1,0 +1,20 @@
+.name-highlight {
+  color: var(--blue);
+  display: inline-block;
+  font-weight: 800;
+  position: relative;
+  text-decoration: none;
+  z-index: 0;
+}
+
+.name-highlight::after {
+  background: linear-gradient(90deg, transparent 0%, rgba(216, 255, 86, 0.55) 12%, var(--lime) 24%, var(--lime) 76%, rgba(216, 255, 86, 0.55) 88%, transparent 100%);
+  bottom: 0.07em;
+  content: "";
+  height: 0.12em;
+  left: -0.12em;
+  position: absolute;
+  right: -0.12em;
+  transform: skewX(-12deg);
+  z-index: -1;
+}
