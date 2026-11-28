@@ -1,0 +1,14 @@
+[Unit]
+Description=Cloudflare Quick Tunnel for Ali Hamza portfolio
+After=network-online.target ali-hamza-portfolio.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+ExecStart=/usr/local/bin/cloudflared tunnel --no-autoupdate --url http://127.0.0.1:8780
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
