@@ -1,0 +1,14 @@
+[Unit]
+Description=Ali Hamza portfolio static website
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/srv/ali-hamza-portfolio
+ExecStart=/usr/bin/python3 -m http.server 8780 --bind 127.0.0.1 --directory /srv/ali-hamza-portfolio
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
