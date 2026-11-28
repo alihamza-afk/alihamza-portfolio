@@ -18,3 +18,10 @@
   transform: skewX(-12deg);
   z-index: -1;
 }
+
+.opportunity-note {
+  color: var(--blue);
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  max-width: 38rem;
+}
